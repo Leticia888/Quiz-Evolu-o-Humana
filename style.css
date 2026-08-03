@@ -1,0 +1,32 @@
+.alternativa{
+    display:block;
+    width:100%;
+    margin:12px 0;
+    padding:16px;
+    border:2px solid #2E7D32;
+    border-radius:10px;
+    background:#1f2937;
+    color:#ffffff;
+    cursor:pointer;
+    transition:0.3s;
+    font-size:17px;
+    font-weight:500;
+    text-align:left;
+}
+
+.alternativa:hover{
+    background:#2E7D32;
+    transform:scale(1.02);
+}
+
+.correta{
+    background:#2e7d32 !important;
+    color:#fff;
+    border-color:#1b5e20;
+}
+
+.errada{
+    background:#c62828 !important;
+    color:#fff;
+    border-color:#8e0000;
+}
